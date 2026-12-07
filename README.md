@@ -9,3 +9,4 @@
 (it’s gonna take me a century redoing my other links bye)
 
 <img width="2000" height="2000" alt="Untitled79_20261207002452" src="https://github.com/user-attachments/assets/abf63907-8323-4c1c-a82c-3e74e102b8a5" />
+ ( 𝘸𝘰𝘳𝘬 𝘪𝘯 𝘱𝘳𝘰𝘨𝘳𝘦𝘴𝘴 𝘭𝘢𝘺𝘰𝘶𝘵) 
