@@ -1,4 +1,5 @@
-<img width="3137" height="2151" alt="Untitled2_20261207000723" src="https://github.com/user-attachments/assets/d43f6988-0a65-44b2-896d-6ed1f357e856" />
+<img width="3137" height="2151" alt="Untitled2_20261207001748" src="https://github.com/user-attachments/assets/7d6723b1-f78d-41cb-b2a7-5394b0362e52" />
+
 
 
 
@@ -14,3 +15,7 @@
 
 
 (it’s gonna take me a century redoing my other links bye)
+
+
+
+<img width="3137" height="2151" alt="Untitled2_20261207001840" src="https://github.com/user-attachments/assets/0af74d74-d052-41b5-9e68-b555080c3e34" />
