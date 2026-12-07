@@ -4,7 +4,8 @@
 
 
 
-<img width="3137" height="2151" alt="Untitled2_20261207000709" src="https://github.com/user-attachments/assets/68d9c7b0-2b1c-42d3-b75c-f456855db93d" />
+<img width="2000" height="2000" alt="Untitled78_20261207002255" src="https://github.com/user-attachments/assets/5ed69411-afab-44d4-a663-dc9faf83d772" />
+
 
 
 <img width="575" height="73" alt="IMG_1151" src="https://github.com/user-attachments/assets/024f0e47-81fd-4420-813e-457424ade5e2" />
